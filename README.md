@@ -15,7 +15,7 @@ that exist *before* analytical artifacts are instantiated or operationalized.
 The repository is intentionally non-operational.
 Its role is to preserve structure, context, and tension — not to produce outputs.
 
-Commercial use is permitted under the repository license.
+All rights are reserved (see `LICENSE`). No licence is granted.
 
 This repository preserves assumptions, contradictions, and structural ideas
 that we deliberately did not move into clean, operational systems

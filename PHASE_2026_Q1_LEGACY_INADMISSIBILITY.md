@@ -1,6 +1,6 @@
 # Phase: Legacy Inadmissibility Testing (Q1 2026)
 
-This document defines the current operational phase of the matrix project.
+This document records the testing posture of Q1 2026 for this repository (state of February 2026; checked 2026-12-06, not updated since).
 
 It does not redefine matrix.
 It describes the present testing posture.
