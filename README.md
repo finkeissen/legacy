@@ -1,4 +1,4 @@
-# LEGACY Repository
+# LEGACY Repository: Archive of Inadmissible Assumptions and Contradictions
 
 > **Finkeissen Research Program — Step 0: Legacy.** Garbage collection for inadmissible or unresolved artifacts: prior assumptions, decisions, patterns, contradictions and limits.  
 > Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Next: [research-program](https://github.com/finkeissen/research-program)
@@ -20,20 +20,12 @@ Its role is to preserve structure, context, and tension — not to produce outpu
 
 All rights are reserved (see `LICENSE`). No licence is granted.
 
-This repository preserves assumptions, contradictions, and structural ideas
-that we deliberately did not move into clean, operational systems
-(Matrix, MMS) — because formalizing them would introduce too much
-tension, ambiguity, or loss.
-
 
 > **Analogy (imperfect, but useful):**  
 > Think of `legacy` as the basement architecture of a very orderly museum.
 > Everything here is preserved, but not everything belongs in the exhibition.
 > Not because it is worthless — but because putting it upstairs would distort
 > what visitors are meant to see.
-
-> Not because it is worthless,
-> but because moving it upstairs would disturb the clarity of the exhibition.
 
 
 ## In one sentence
