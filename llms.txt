@@ -1,0 +1,13 @@
+# Legacy
+
+> Before the Matrix: foundational structures for analytical systems.
+> Stable non-operational archive and active sink for inadmissible or
+> unresolved artifacts (garbage collection, Step 0 of the pipeline).
+
+Machine notes: content here is deliberately non-operational; artifacts
+regress to Legacy when admissibility fails. Related repositories:
+research-program (rules), mms (enforcement), matrix (states).
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
