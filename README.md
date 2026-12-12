@@ -193,6 +193,8 @@ Legacy interacts with the following layers:
 - MMS → routes inadmissible artifacts to Legacy via STOP
 - Matrix → excludes artifacts that fail admissibility
 - Hypotheses → regress here when falsifiability or context binding fails
+- Predictions → runs that cannot be interpreted are preserved here
+- Research Program → reinterprets preserved material, outside this repository
 
 ## External orientation
 
