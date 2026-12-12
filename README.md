@@ -1,5 +1,8 @@
 # LEGACY Repository
 
+> **Finkeissen Research Program — Step 0: Legacy.** Garbage collection for inadmissible or unresolved artifacts: prior assumptions, decisions, patterns, contradictions and limits.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Next: [research-program](https://github.com/finkeissen/research-program)
+
 **Before the Matrix.  
 Foundational structures for analytical systems.**
 
